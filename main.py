@@ -10,20 +10,22 @@ print("coucou !")
 
 #la cible
 import random
-random.randint(1,10)
 prix_a_trouver = random.randint(1,10)
 
 print("prix à trouver: (prix_a_trouver)")
 
-#L'essai
-essai = input("Votre proposition (entre 1 et 10):")
+for i in range (5):
 
-# La comparaison
-if prix_a_trouver == essai :
-    print("Bravo !")
-elif prix_a_trouver < essai :
-    print("Trop élevé...")
-else : 
-    print("Trop peu...")
-
+    #L'essai
+    essai = input("Votre proposition (entre 1 et 10):")
+    essai= int(essai)
     
+    # La comparaison
+    if prix_a_trouver == essai :
+        print("Bravo !")
+    elif prix_a_trouver < essai :
+        print("Trop élevé...")
+    else : 
+        print("Trop peu...")
+
+print("fin du jeu")
